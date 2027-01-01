@@ -205,6 +205,8 @@ Citrix what is load balancing: https://www.citrix.com/en-in/solutions/app-delive
 
 Nginx Load Balancing: https://www.nginx.com/resources/glossary/load-balancing/
 
+Load balancing fundamentals: https://www.faangplus.com/practice/hld/key-concepts/scaling-and-load-balancing/topic-pages/scaling-and-load-balancing-load-balancing — Covers routing, health checks, and graceful server removal.
+
 Consistent hashing: https://michaelnielsen.org/blog/consistent-hashing/
 
 #### Alerts and Anomaly Detection
